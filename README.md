@@ -13,8 +13,8 @@ Co-author, with colleagues and IIT Kharagpur researchers: [LLM Evaluations for B
 | Project | What it does |
 |---|---|
 | [aegis-risk-analytics](https://github.com/abhishekshinde0/aegis-risk-analytics) | Portfolio risk: VaR, stress tests, optimisation and model validation, with an [online dashboard](https://abhishekshinde0.github.io/aegis-risk-analytics/) |
-| [backtest-auditor](https://github.com/abhishekshinde0/backtest-auditor) | Audits a trading backtest for look-ahead, bad data, costs and luck |
-| [forensic-screener](https://github.com/abhishekshinde0/forensic-screener) | Six earnings-quality checks on a listed company, with an AI memo that cannot invent a number |
+| [backtest-auditor](https://github.com/abhishekshinde0/backtest-auditor) | Audits a trading backtest for look-ahead, bad data, costs and luck. [Try it on your own file](https://abhishekshinde0.github.io/backtest-auditor/) |
+| [forensic-screener](https://github.com/abhishekshinde0/forensic-screener) | Six earnings-quality checks on a listed company, with an AI memo that cannot invent a number. [Try it on your own figures](https://abhishekshinde0.github.io/forensic-screener/) |
 
 [LinkedIn](https://www.linkedin.com/in/abhishekshinde0/)
 
